@@ -1,0 +1,92 @@
+[
+  {
+    "source": "https://arxiv.org/html/2612.31117v1/fig1_bits_vs_speed.svg",
+    "name": "figure-1-fig1-bits-vs-speed.png",
+    "caption": "(a) Decode cost",
+    "size": [
+      2800,
+      1578
+    ]
+  },
+  {
+    "source": "https://arxiv.org/html/2612.31117v1/fig1_bits_vs_error.svg",
+    "name": "figure-2-fig1-bits-vs-error.png",
+    "caption": "(b) Weight error",
+    "size": [
+      2800,
+      1578
+    ]
+  },
+  {
+    "source": "https://arxiv.org/html/2612.31117v1/fig_fetch_bpw.svg",
+    "name": "figure-3-fig-fetch-bpw.png",
+    "caption": "(a) Illustration of fetch cost vs BPE.",
+    "size": [
+      2800,
+      1578
+    ]
+  },
+  {
+    "source": "https://arxiv.org/html/2612.31117v1/fig_dequant_candidates.svg",
+    "name": "figure-4-fig-dequant-candidates.png",
+    "caption": "(b) Dequant cost of select formats from the viable set.",
+    "size": [
+      2800,
+      1578
+    ]
+  },
+  {
+    "source": "https://arxiv.org/html/2612.31117v1/fig_viability_time_2up.svg",
+    "name": "figure-5-fig-viability-time-2up.png",
+    "caption": "(a) Viability",
+    "size": [
+      2800,
+      1736
+    ]
+  },
+  {
+    "source": "https://arxiv.org/html/2612.31117v1/fig_viability_prune_2up.svg",
+    "name": "figure-6-fig-viability-prune-2up.png",
+    "caption": "(b) Pruning within the 4-bit range",
+    "size": [
+      2800,
+      1736
+    ]
+  },
+  {
+    "source": "https://arxiv.org/html/2612.31117v1/fig_allocator_bits_2up.svg",
+    "name": "figure-7-fig-allocator-bits-2up.png",
+    "caption": "(a) Bit allocation for Qwen3.5 35B A3B: varied σ \\sigma",
+    "size": [
+      2800,
+      1578
+    ]
+  },
+  {
+    "source": "https://arxiv.org/html/2612.31117v1/fig_allocator_objacc_2up.svg",
+    "name": "figure-8-fig-allocator-objacc-2up.png",
+    "caption": "(b) Objective against measured accuracy",
+    "size": [
+      2800,
+      1578
+    ]
+  },
+  {
+    "source": "https://arxiv.org/html/2612.31117v1/figures/fig_alloc_frontier.png",
+    "name": "figure-9-fig-alloc-frontier.png",
+    "caption": "Figure 7: Predicted objective against storage budget at the decode budgets of the Q4_0 and Q4_K_M\nmatches and without a decode constraint. The Q4_K_S and Q3_K_M decode budgets coincide with the\nunconstrained line and are not drawn. Points are the stored allocations.",
+    "size": [
+      4320,
+      1500
+    ]
+  },
+  {
+    "source": "https://arxiv.org/html/2612.31117v1/figures/fig_alloc_heatmaps.png",
+    "name": "figure-10-fig-alloc-heatmaps.png",
+    "caption": "Figure 8: Top: per-tensor objective at uniform Q4_0, by layer and role (log scale). Bottom: bits per\nelement of the Q4_K_M-matched allocation. Grey cells are roles absent from that layer (the Qwen3.5\nmodels alternate linear- and full-attention layers).",
+    "size": [
+      4320,
+      2760
+    ]
+  }
+]
